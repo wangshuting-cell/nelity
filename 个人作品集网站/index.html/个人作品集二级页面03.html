@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集 - 联系我</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1 class="logo-text">PORTFOLIO</h1>
+        </div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="个人作品集首页.html" class="nav-link">首页</a></li>
+                <li class="nav-item"><a href="个人作品集二级页面01.html" class="nav-link active">关于我</a></li>
+                <li class="nav-item"><a href="个人作品集二级页面02.html" class="nav-link">作品集</a></li>
+                <li class="nav-item"><a href="个人作品集二级页面03.html" class="nav-link">联系我</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main contact-main">
+        <div class="contact-container">
+            <section class="contact-info">
+                <div class="section-title">联系信息</div>
+                <div class="info-list">
+                    <div class="info-item">
+                        <i class="fa fa-envelope info-icon"></i>
+                        <div class="info-content">
+                            <h3 class="info-title">邮箱</h3>
+                            <p class="info-text">example@xxx.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa fa-phone info-icon"></i>
+                        <div class="info-content">
+                            <h3 class="info-title">电话</h3>
+                            <p class="info-text">138****1234</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa fa-map-marker info-icon"></i>
+                        <div class="info-content">
+                            <h3 class="info-title">地址</h3>
+                            <p class="info-text">XX市XX区XX大学设计系</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa fa-github info-icon"></i>
+                        <div class="info-content">
+                            <h3 class="info-title">GitHub</h3>
+                            <p class="info-text">github.com/xxx</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <div class="section-title">留言给我</div>
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name" class="form-label">姓名</label>
+                        <input type="text" id="name" class="form-input" placeholder="请输入您的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">邮箱</label>
+                        <input type="email" id="email" class="form-input" placeholder="请输入您的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tel" class="form-label">电话</label>
+                        <input type="tel" id="tel" class="form-input" placeholder="请输入11位手机号" pattern="[0-9]{11}">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">留言内容</label>
+                        <textarea id="message" class="form-textarea" rows="5" placeholder="请输入您的留言内容" required></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">提交留言</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 个人作品集 版权所有</p>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fa fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fa fa-behance"></i></a>
+                <a href="#" class="social-icon"><i class="fa fa-dribbble"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top"><i class="fa fa-arrow-up"></i></a>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集 - 作品展示</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1 class="logo-text">PORTFOLIO</h1>
+        </div>
+        <nav class="nav">
+            <ul class="nav-list">
+               <li class="nav-item"><a href="个人作品集首页.html" class="nav-link">首页</a></li>
+                <li class="nav-item"><a href="个人作品集二级页面01.html" class="nav-link active">关于我</a></li>
+                <li class="nav-item"><a href="个人作品集二级页面02.html" class="nav-link">作品集</a></li>
+                <li class="nav-item"><a href="个人作品集二级页面03.html" class="nav-link">联系我</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main portfolio-main">
+        <section class="filter-section">
+            <div class="section-title">作品合集</div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="ui">UI设计</button>
+                <button class="filter-btn" data-filter="web">网页开发</button>
+                <button class="filter-btn" data-filter="brand">品牌设计</button>
+            </div>
+        </section>
+
+        <section class="portfolio-grid">
+            <article class="portfolio-card" data-category="ui">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/茶叶首页.png" alt="茶叶APP UI设计" class="card-img">
+                        <h3 class="card-title">茶叶APP UI设计</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="card-back-title">茶叶APP UI设计</h3>
+                        <p class="card-back-desc">基于用户体验设计的茶叶类APP界面，包含科普、购物、数据等功能模块。</p>
+                        <div class="card-back-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">UI设计</span>
+                            <span class="tag">用户调研</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-card" data-category="ui">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/博物馆二级页面01.jpg" alt="博物馆网页设计" class="card-img">
+                        <h3 class="card-title">博物馆网页设计</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="card-back-title">博物馆网页设计</h3>
+                        <p class="card-back-desc">基于原网页进行优化设计的博物馆网页，让功能和板式更利于用户使用</p>
+                        <div class="card-back-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">网页UI</span>
+                            <span class="tag">交互设计</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-card" data-category="web">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/书籍板式设计.jpg" alt="书籍板式设计" class="card-img">
+                        <h3 class="card-title">书籍板式设计</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="card-back-title">书籍板式设计</h3>
+                        <p class="card-back-desc">根据广州考察进行的考察报告板式设计</p>
+                        <div class="card-back-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">书籍</span>
+                            <span class="tag">板式设计</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-card" data-category="web">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/个人博客.jpg" alt="个人博客页面" class="card-img">
+                        <h3 class="card-title">个人博客页面</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="card-back-title">个人博客页面</h3>
+                        <p class="card-back-desc">极简风格的个人博客前端页面，支持文章分类、标签筛选与夜间模式切换功能。</p>
+                        <div class="card-back-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Flex布局</span>
+                            <span class="tag">动效设计</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-card" data-category="brand">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/衣食住行logo.jpg" alt="衣食住行LOGO设计" class="card-img">
+                        <h3 class="card-title">衣食住行LOGO设计</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="card-back-title">衣食住行LOGO设计</h3>
+                        <p class="card-back-desc">国风衣食住行logo，以简约线条绘传统元素</p>
+                        <div class="card-back-tags">
+                            <span class="tag">LOGO设计</span>
+                            <span class="tag">品牌视觉</span>
+                            <span class="tag">VI设计</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-card" data-category="brand">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="images/劳动海报.jpg" alt="劳动节海报设计" class="card-img">
+                        <h3 class="card-title">劳动节海报设计</h3>
+                    </div>
+                    <div class="card-back">
+                        <h3 class="card-back-title">劳动节海报设计</h3>
+                        <p class="card-back-desc">麦田劳作绘劳动，五一致敬劳动榜样；金黄麦浪映初心，躬身耕耘皆英雄</p>
+                        <div class="card-back-tags">
+                            <span class="tag">海报设计</span>
+                            <span class="tag">公益设计</span>
+                            <span class="tag">色彩搭配</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 个人作品集 版权所有</p>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fa fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fa fa-behance"></i></a>
+                <a href="#" class="social-icon"><i class="fa fa-dribbble"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top"><i class="fa fa-arrow-up"></i></a>
+    <script src="js/main.js"></script>
+</body>
+</html>
